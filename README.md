@@ -1,29 +1,35 @@
-# Hi! 🤔
+# Mohd Asad — Personal Website
 
-This is my personal website, built with [Astro](https://astro.build/), [Solid](https://www.solidjs.com/) and [UnoCSS](https://github.com/antfu/unocss).
-
-The [previous version](https://github.com/Renovamen/renovamen.github.io/tree/vitesse) is built with [Vitesse](https://github.com/antfu/vitesse).
-
-Anyway, just have fun: [zxh.me](https://zxh.me)
+My personal portfolio website built with [Astro](https://astro.build/), [Solid](https://www.solidjs.com/), [TypeScript](https://www.typescriptlang.org/) and [UnoCSS](https://github.com/antfu/unocss).
 
 
 &nbsp;
 
-## Usage
+## Tech Stack
 
-Clone the repo and install dependencies:
+- **Framework:** Astro
+- **UI:** SolidJS
+- **Styling:** UnoCSS
+- **Language:** TypeScript
+
+
+&nbsp;
+
+## Getting Started
+
+Install dependencies:
 
 ```bash
-pnpm i
+pnpm install
 ```
 
-Start developing the site:
+Run the dev server:
 
 ```bash
 pnpm dev
 ```
 
-Build for production with minification:
+Build for production:
 
 ```bash
 pnpm build
@@ -32,18 +38,8 @@ pnpm build
 
 &nbsp;
 
-## Credits
-
-- [antfu.me]( https://antfu.me/)
-- [qbb.sh](https://www.qbb.sh/)
-- [AstroPaper](https://github.com/satnaing/astro-paper)
-- [Vitepress](https://vitepress.vuejs.org/)
-- [Computer Modern Sans](https://checkmyworking.com/cm-web-fonts/)
-
-
-&nbsp;
-
 ## License
 
 [MIT](LICENSE)
-# personal-website
+
+<!-- Template originally by Xiaohan Zou (https://github.com/Renovamen/renovamen.github.io) -->

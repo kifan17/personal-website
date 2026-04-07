@@ -41,20 +41,20 @@ export const Navbar: Component<{
       }`}
     >
       <a class="font-bold text-fg-light hover:text-fg-dark" href="/">
-        <span text-lg>hi@zxh</span>
+        <span text-lg>Mohd Asad</span>
         <div class="prompt i-fa6-solid:angle-right inline-block" />
         <span class="blink">_</span>
       </a>
 
       <nav hstack gap-x-4>
-        <a
+        {/* <a
           class={`nav-item ${props.activePage === "publications" && "nav-active"}`}
           href="/publications"
           aria-label="Publications"
         >
           <div i-lucide:scroll class="md:hidden size-4.5" />
           <span lt-md:hidden>Publications</span>
-        </a>
+        </a> */}
 
         <a
           class={`nav-item ${props.activePage === "projects" && "nav-active"}`}
@@ -65,14 +65,14 @@ export const Navbar: Component<{
           <span lt-md:hidden>Projects</span>
         </a>
 
-        <a
+        {/* <a
           class={`nav-item ${props.activePage === "posts" && "nav-active"}`}
           href="/posts"
           aria-label="Blog"
         >
           <div i-majesticons:pencil-line class="md:hidden" />
           <span lt-md:hidden>Blog</span>
-        </a>
+        </a> */}
 
         <a
           class={`nav-item ${props.activePage === "search" && "nav-active"}`}

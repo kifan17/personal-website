@@ -1,24 +1,25 @@
 export const SITE = {
-  website: "https://zxh.me/",
-  title: "Xiaohan Zou",
-  desc: "PhD student at Penn State",
-  author: "Xiaohan Zou"
+  website: "https://mohdasad.vercel.app", // TODO: update with actual Vercel deployment URL
+  title: "Mohd Asad",
+  desc: "Software Engineer",
+  author: "Mohd Asad"
 };
 
 export const THEME = {
   editLink: {
     pattern:
-      "https://github.com/Renovamen/renovamen.github.io/edit/main/src/content/blog:path",
+      "https://github.com/kifan17/kifan17.github.io/edit/main/src/content/blog:path",
     text: "Edit this page on GitHub"
   },
   lastUpdatedText: "Last updated: "
 };
 
+// GISCUS comments disabled — configure with your own repo if needed
 export const GISCUS = {
-  repo: "This-is-an-Apple/giscus-zxh.io",
-  repoId: "R_kgDOGl2SjQ",
-  category: "Announcements",
-  categoryId: "DIC_kwDOGl2Sjc4CAcxK",
+  repo: "",
+  repoId: "",
+  category: "",
+  categoryId: "",
   light: "light",
-  dark: `${SITE.website}/css/giscus-dark.css`
+  dark: ""
 };

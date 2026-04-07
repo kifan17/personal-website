@@ -1,85 +1,38 @@
 ---
-name: Xiaohan Zou
-subname: 邹笑寒
+name: Mohd Asad
+subname: Software Engineer
 avatarFront: /img/avatar.jpg
-avatarBack: /img/me.jpg
-tltr: I do machine learning by day and build things for the web by night.
+avatarBack: /img/mypic.jpg
+tltr: I build full-stack web apps by day and grind DSA by night.
 socials:
-  - icon: i-academicons:cv
-    link: /files/cv/en.pdf
   - icon: "i-ion:mail-outline"
-    link: "mailto:renovamenzxh@gmail.com"
+    link: "mailto:mansooriasad07@gmail.com"
   - icon: i-eva:github-outline
-    link: https://github.com/Renovamen
+    link: https://github.com/kifan17
   - icon: i-radix-icons:linkedin-logo
-    link: https://www.linkedin.com/in/xiaohan-zou
-  - icon: i-academicons:google-scholar
-    link: https://scholar.google.com/citations?user=RuW6xgMAAAAJ
-  - icon: i-carbon:logo-x
-    link: https://www.twitter.com/renovamen_zxh
-  - icon: i-ant-design:zhihu-outlined
-    link: https://www.zhihu.com/people/chao-neng-gui-su
-  - icon: i-ic:twotone-catching-pokemon
-    link: https://portfolio.zxh.me
-    name: Portfolio
-  - icon: i-mingcute:dashboard-4-line
-    link: https://dashboard.zxh.me
-    name: Dashboard
+    link: https://www.linkedin.com/in/mohd-asad-80a77a290
 ---
 
 
 ## Bio
 
-I am a Ph.D. student in the [Computer Science and Engineering](https://www.eecs.psu.edu/) department at [Pennsylvania State University](https://www.psu.edu/) advised by Prof. [George Kesidis](https://www.cse.psu.edu/~gik2/) and Prof. [Lu Lin](https://louise-lulin.github.io/). My current research focuses on improving the reliability of multimodal large language models.
+I am a final-year [Electronics & Communication Engineering](https://jssaten.ac.in/) student at [JSS Academy of Technical Education, Noida](https://jssaten.ac.in/).
 
-Previously, I received my master's degree in [Computer Science](https://www.bu.edu/cs/) from [Boston University](https://www.bu.edu/) and my bachelor's degree in [Software Engineering](http://sse.tongji.edu.cn/) from [Tongji University](https://www.tongji.edu.cn/). I also interned at Oracle (OCI) and Kuaishou.
+My programming foundation is in C++ and Data Structures & Algorithms — that's where I built the problem-solving instincts I carry into everything I build. On the web side, I work with a modern full-stack: React, Node.js, Express, and PostgreSQL. I'd describe myself as a solid intermediate developer — I understand the stack well enough to ship real projects, and I'm always pushing to go deeper.
 
-By the way, take a look at [some things](/projects) I've built as a web developer, featuring [ohmycv.app](https://ohmycv.app) - a sleek, in-browser, privacy-first Markdown resume builder.
+Some of what I've built: [SoundSpace](/projects/soundspace) — a real-time collaborative music platform using WebSockets with a live voting algorithm that reorders playlists dynamically, and a [GitHub PR Reviewer](/projects/github-pr-reviewer) — a code review automation tool that extends GitHub's REST API to flag issues across changed files with severity ratings.
 
-
-## Selected Publications <span text-base>(see the <a href="/publications">full list</a> or <a href="https://scholar.google.com/citations?user=RuW6xgMAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>)</span>
-
-:::paper[/img/publications/shiftdc.png]
-**Understanding and Rectifying Safety Perception Distortion in VLMs**
-
-<u>Xiaohan Zou</u>, Jian Kang, George Kesidis, Lu Lin
-
-*NeurIPS 2025*
-
-[paper](https://arxiv.org/abs/2502.13095)
-:::
-
-:::paper[/img/publications/costep.png]
-**Learning Conditional Space-Time Prompt Distributions for Video Class-Incremental Learning**
-
-<u>Xiaohan Zou</u>, Shu Zhao, Wenchao Ma
-
-*CVPR 2025 (Highlight)*
-
-[paper](https://openaccess.thecvf.com/content/CVPR2025/html/Zou_Learning_Conditional_Space-Time_Prompt_Distributions_for_Video_Class-Incremental_Learning_CVPR_2025_paper.html)
-:::
-
-:::paper[/img/publications/rebq.png]
-**Reconstruct before Query: Continual Missing Modality Learning with Decomposed Prompt Collaboration**
-
-Shu Zhao, <u>Xiaohan Zou</u>, Tan Yu, Huijuan Xu
-
-*Preprint*
-
-[arXiv\:2403.11373](https://arxiv.org/abs/2403.11373) / [code](https://github.com/Tree-Shu-Zhao/RebQ.pytorch)
-:::
+I'm particularly interested in the intersection of software engineering and AI tooling — I like working close to the infrastructure: understanding how systems talk to each other, where they break, and how to make them faster.
 
 
 ## Miscellaneous
 
-- 🚀 This [personal website](https://github.com/Renovamen/renovamen.github.io) is built with [Astro](https://astro.build/), [Solid](https://www.solidjs.com/) and [UnoCSS](https://github.com/antfu/unocss)
+- 🛠 This [portfolio](https://github.com/kifan17/portfolio) is built with [Astro](https://astro.build/), TypeScript and [UnoCSS](https://github.com/antfu/unocss)
 
-- 🧐 _Renovamen_ is a Latin word meaning _renewal_
+- 🧩 Currently grinding LeetCode — Arrays, Trees, Graphs, Dynamic Programming
 
-- 🖥 Ex-OIer/ACMer
+- ⚡ I find real-time systems genuinely fascinating — WebSockets, event queues, race conditions and all
 
-- 🥎 Used to be a member of the softball team of Tongji University
+- 🎵 Built a music platform, but my actual music taste is all over the place
 
-- 🌭 My dream: `while(sleeping){money++;}`
-
-- 🕹️ Currently interested in *No Man's Sky* and *Minecraft*
+- 🌱 Always building something — if I'm not coding it, I'm planning it

@@ -29,10 +29,10 @@ I'm particularly interested in the intersection of software engineering and AI t
 
 - 🛠 This [portfolio](https://github.com/kifan17/portfolio) is built with [Astro](https://astro.build/), TypeScript and [UnoCSS](https://github.com/antfu/unocss)
 
-- 🧩 Currently grinding LeetCode — Arrays, Trees, Graphs, Dynamic Programming
+- 🧩 Currently grinding LeetCode - Arrays, Trees, Graphs, Dynamic Programming
 
-- ⚡ I find real-time systems genuinely fascinating — WebSockets, event queues, race conditions and all
+- ⚡ I find real-time systems genuinely fascinating - WebSockets, event queues, race conditions and all
 
 - 🎵 Built a music platform, but my actual music taste is all over the place
 
-- 🌱 Always building something — if I'm not coding it, I'm planning it
+- 🌱 Always building something - if I'm not coding it, I'm planning it

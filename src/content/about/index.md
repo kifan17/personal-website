@@ -18,11 +18,11 @@ socials:
 
 I am a final-year [Electronics & Communication Engineering](https://jssaten.ac.in/) student at [JSS Academy of Technical Education, Noida](https://jssaten.ac.in/).
 
-My programming foundation is in C++ and Data Structures & Algorithms — that's where I built the problem-solving instincts I carry into everything I build. On the web side, I work with a modern full-stack: React, Node.js, Express, and PostgreSQL. I'd describe myself as a solid intermediate developer — I understand the stack well enough to ship real projects, and I'm always pushing to go deeper.
+My programming foundation is in C++ and Data Structures & Algorithms that's where I built the problem-solving instincts I carry into everything I build. On the web side, I work with a modern full-stack: React, Node.js, Express, and PostgreSQL. I'd describe myself as a solid intermediate develope. I understand the stack well enough to ship real projects, and I'm always pushing to go deeper.
 
-Some of what I've built: [SoundSpace](/projects/soundspace) — a real-time collaborative music platform using WebSockets with a live voting algorithm that reorders playlists dynamically, and a [GitHub PR Reviewer](/projects/github-pr-reviewer) — a code review automation tool that extends GitHub's REST API to flag issues across changed files with severity ratings.
+Some of what I've built: [SoundSpace](/projects/soundspace) a real-time collaborative music platform using WebSockets with a live voting algorithm that reorders playlists dynamically, and a [GitHub PR Reviewer](/projects/github-pr-reviewer) a code review automation tool that extends GitHub's REST API to flag issues across changed files with severity ratings.
 
-I'm particularly interested in the intersection of software engineering and AI tooling — I like working close to the infrastructure: understanding how systems talk to each other, where they break, and how to make them faster.
+I'm particularly interested in the intersection of software engineering and AI tooling. I like working close to the infrastructure: understanding how systems talk to each other, where they break, and how to make them faster.
 
 
 ## Miscellaneous
